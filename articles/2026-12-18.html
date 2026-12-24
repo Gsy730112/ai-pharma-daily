@@ -1,0 +1,37 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="12月17日凌晨，《自然》在线刊出来自上海的一项成果：上海交大与哥本哈根大学合作，第一次把蛋白质&quot;怎么动&quot;装进统一的AI框架。过去AI给蛋白质拍的是静态&quot;定妆照&quot;，这次换成动态电影。药物能否嵌入，往往就藏在它扭动的一瞬。这天从分子设计、临床">
+<title>AI看清了会动的蛋白质 · AI 制药行业每日动态</title><link rel="stylesheet" href="../assets/style.css"></head><body>
+<div class="top"><div class="inner"><div class="brand">AI 制药行业每日动态</div><h1><a href="../index.html" style="color:inherit">AI看清了会动的蛋白质</a></h1><p>独立归档 · 全文阅读 · 按日期归档</p></div></div><main class="wrap">
+<nav class="readnav"><a href="../index.html">‹ 全部文章</a><span class="sp"></span><a href="2026-12-17.html">← 上一篇</a><a href="2026-12-19.html">下一篇 →</a></nav><article class="reader">
+<div class="readmeta">AI 制药行业每日动态 · 2026-12-18 · 来源 13 条</div>
+<h1>AI看清了会动的蛋白质</h1>
+<p class="lead">12月17日凌晨，《自然》在线刊出来自上海的一项成果：上海交大与哥本哈根大学合作，第一次把蛋白质"怎么动"装进统一的AI框架。过去AI给蛋白质拍的是静态"定妆照"，这次换成动态电影。药物能否嵌入，往往就藏在它扭动的一瞬。这天从分子设计、临床申报到融资授权，几条线方向一致。</p>
+<h2>看清蛋白质怎么动，才算真正看清</h2>
+<p>12月17日，上海交通大学生命科学技术学院陈海峰团队与哥本哈根大学合作，在《自然》发表生成式框架IDPFold2。蛋白质由稳定的折叠区和飘动的无序区组成，人类约三分之一的蛋白区域没有固定形状，这也是癌症、神经退行性疾病里大量致病蛋白长期难以成药的原因。团队给模型装上"混合专家"架构：由路由器判断每段序列的特性，刚性区交给"折叠专家"，柔性区交给"无序专家"。在1000多个蛋白的基准测试里，它生成的构象集合与核磁共振、小角X射线散射等观测高度吻合。过去追踪一次蛋白运动要耗掉数周超算机时，如今输入一条序列，几分钟就能给出上千种构象。模型权重、训练数据和代码已全部开源。</p>
+<p>同一天，北京智源人工智能研究院OpenComplex团队宣布，已在12月15日开源模块化药物设计引擎OCDDE v0.1。它建在全原子生成模型OpenComplex 2.5之上，走"采样优先"路线：科研人员或大模型智能体只需给出蛋白质序列和2D SMILES（分子的二维结构写法），就能在本地跑完药物发现与优化的关键决策。虚拟筛选（用电脑在海量化合物里先挑出可能结合靶点的分子，靶点即药物瞄准的蛋白位点）只是其中一环。公开基准上，它的隐蔽口袋恢复率达85.3%，AlphaFold 3只有50%；在PoseBusters v2的22项物化检查里联合成功率86%。团队还把底层模型适配到昇腾910C国产算力，整机推理吞吐最高达英伟达H100的1.27倍。</p>
+<h2>看清之后，分子接连进入临床</h2>
+<p>12月17日，圣地亚哥的Iambic（Nasdaq: IAM）向FDA（美国食品药品监督管理局）提交IND（新药临床试验申请，拿到它才能开始人体试验），拟启动IAM-C1的I/II期试验，适应症为HR+/HER2阴性乳腺癌和CCNE1扩增癌症。这是公司三个月内的第二份IND，也是累计第三份。IAM-C1是一枚选择性CDK2/4双抑制剂。临床I期先看安全和剂量，II期再看初步疗效。临床前数据里，在一个患者来源的耐药模型中，它把肿瘤生长抑制率做到78%，哌柏西利只有24%；动物模型中中性粒细胞下降约13%，低于联合方案的48%和哌柏西利的69%。同日公司还宣布，与日本武田的合作达成第二个临床前里程碑，收到400万美元付款。</p>
+<p>中国这边，英矽智能12月17日提名ISM6200滴眼液为潜在全球首创PCC（临床前候选化合物，即还没进人体、但值得重点押注的分子），用于糖皮质激素性青光眼。这是它自2021年以来提名的第37个PCC。公司用生成式AI平台做适应症拓展，把去年4月已提名的ISM6200片剂改成眼部局部给药。在诱导青光眼的小鼠模型里，第27天停药时ISM6200滴眼液把眼压降幅做到53%，噻吗洛尔滴眼液只有18.2%。PCC终究只是候选分子，离上市还远，但第37个这个数字，比单个分子的漂亮数据更能说明平台的产出节奏。</p>
+<h2>资本与订单跟着平台走</h2>
+<p>12月16日，美国Terray Therapeutics宣布完成1.57亿美元超额认购C轮融资，Apandion领投，英伟达、Jane Street等机构参投。它的EMMI平台靠定制微阵列积累分子与靶点的相互作用数据，数据库已超过250亿条，每月还在增加约10亿条；公司称，对筛查过的复杂靶点，90%以上都产出了起始化学分子。钱将用于推进自研管线、扩大与百时美施贵宝等药企的合作，并对外授权技术；领头项目目标2027年进临床，目前仍停留在临床前。</p>
+<p>同一天，欧洲也有授权落地。12月17日，瑞士Basilea从英国Oxford Drug Design引进一项临床前广谱抗菌项目，针对耐药革兰阴性菌引起的院内感染。ODD用生成式计算方法和tRNA合成酶方面的专长寻找新化学结构。按协议，首付款未披露，开发及商业化里程碑合计最高1.15亿美元，另有阶梯销售提成；非营利机构CARB-X先给150万美元非稀释资金，支持到提名临床候选分子。License-out（把自研药物或平台的权益授权出去、换取首付款和里程碑款）在这里成了小型发现公司接上大药企商业化能力的一条路。</p>
+<h2>规则往前挪，验证仍是硬指标</h2>
+<p>政策层面，英国12月17日公布Mission One计划：投入3450万（公告未标币种），由UKRI牵头，资助开放数据集、AI模型等临床前药物发现工具，并把ADMET（吸收、分布、代谢、排泄、毒性，判断一个分子能否成药的体检项）预测列为重点；同时成立顾问委员会，成员包括MHRA、Wellcome、EMBL-EBI以及Boltz、Recursion等机构代表，目标到2030年把可供试验的药物交付周期压到100天。文件也承认，最难的一步仍是让AI设计的药在真实世界被证明有效。本窗口内，中国NMPA（国家药监局）与欧洲EMA（欧洲药品管理局）未见新的AI专项政策发布。</p>
+<p>回到凌晨那篇《自然》论文。IDPFold2把蛋白质运动瞬间暴露的"隐藏结合位点"揭示出来，OCDDE又把从序列到决策的流程开源。看得见，正在变成做得出来。接下来有一个具体的指标值得盯：这批开源模型里，第一个真正基于动态构象设计、并递交IND的分子，何时出现。</p>
+<h2>信息来源</h2><ol>
+<li><a href="https://www.stdaily.com/web/gdxw/2026-12/17/content_631824.html" rel="noopener noreferrer">科技日报</a></li>
+<li><a href="https://news.sjtu.edu.cn/jdzh/20261217/228628.html" rel="noopener noreferrer">上海交通大学官网</a></li>
+<li><a href="https://www.chinanews.com.cn/sh/2026/12-17/10750325.shtml" rel="noopener noreferrer">中新网</a></li>
+<li><a href="https://finance.yahoo.com/healthcare/articles/iambic-submits-ind-iam-c1-130000088.html" rel="noopener noreferrer">雅虎财经/GlobeNewswire</a></li>
+<li><a href="https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/iambic-achieves-second-preclinical-milestone-in-ai-driven-collaboration-with-takeda-triggering-4-million-payment/2493488" rel="noopener noreferrer">马尼拉时报</a></li>
+<li><a href="https://www.biospace.com/business/terray-takes-home-157m-in-nvidia-backed-series-c-to-boost-ai-drug-discovery-platform" rel="noopener noreferrer">BioSpace</a></li>
+<li><a href="https://www.pharmaceutical-technology.com/news/terray-therapeutics-157m-drug-discovery-platform/" rel="noopener noreferrer">Pharmaceutical Technology</a></li>
+<li><a href="https://www.worldpharma.ai/insights/basilea-licenses-oxford-drug-designs-ai-found-gram-negative-antibiotic-for-up" rel="noopener noreferrer">World Pharma AI</a></li>
+<li><a href="https://www.law-week.com/mishcon-de-reya-advises-oxford-drug-design-on-basilea-licensing-deal" rel="noopener noreferrer">Law Week</a></li>
+<li><a href="https://www.163.com/dy/article/LEC2M22I05509P4E.html" rel="noopener noreferrer">网易/医药健闻</a></li>
+<li><a href="https://www.bjnews.com.cn/detail/1797515755129878.html" rel="noopener noreferrer">新京报</a></li>
+<li><a href="https://www.bbtnews.com.cn/2026/1217/614406.shtml" rel="noopener noreferrer">北京商报</a></li>
+<li><a href="https://www.unite.ai/uk-unveils-ai-drug-discovery-award-and-council-for-100-day-goal" rel="noopener noreferrer">Unite.AI</a></li>
+</ol>
+</article><footer>本站为 AI 制药行业每日动态 的独立归档，原有邮件推送继续保留。域名 gsy730112.github.io/ai-pharma-daily</footer></main></body></html>

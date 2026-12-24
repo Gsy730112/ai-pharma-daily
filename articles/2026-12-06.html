@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="谷歌DeepMind 12月1日开源的CellGemma，把细胞对药物的反应变成一次计算，并与CAR-T（把患者免疫细胞改造后回输体内攻击肿瘤的疗法）先驱卡尔·朱恩的团队合作，在实验室里找到了让耐药肿瘤重新被CAR-T细胞杀伤的药物。同一周">
+<title>模型先试药，湿实验室开始排队 · AI 制药行业每日动态</title><link rel="stylesheet" href="../assets/style.css"></head><body>
+<div class="top"><div class="inner"><div class="brand">AI 制药行业每日动态</div><h1><a href="../index.html" style="color:inherit">模型先试药，湿实验室开始排队</a></h1><p>独立归档 · 全文阅读 · 按日期归档</p></div></div><main class="wrap">
+<nav class="readnav"><a href="../index.html">‹ 全部文章</a><span class="sp"></span><a href="2026-12-05.html">← 上一篇</a><a href="2026-12-07.html">下一篇 →</a></nav><article class="reader">
+<div class="readmeta">AI 制药行业每日动态 · 2026-12-06 · 来源 9 条</div>
+<h1>模型先试药，湿实验室开始排队</h1>
+<p class="lead">谷歌DeepMind 12月1日开源的CellGemma，把细胞对药物的反应变成一次计算，并与CAR-T（把患者免疫细胞改造后回输体内攻击肿瘤的疗法）先驱卡尔·朱恩的团队合作，在实验室里找到了让耐药肿瘤重新被CAR-T细胞杀伤的药物。同一周，英伟达也交出了RNA模型CodonFM-5B。算法批量产出候选分子的时代，瓶颈挪到了另一头：排队等实验。</p>
+<h2>巨头同周开源两张模型，算法越快越缺实验台</h2>
+<p>CellGemma基于Gemma 4 E4B架构，用超过5.64亿个细胞状态训练，能预测细胞对小分子药物、细胞因子、CRISPR基因编辑与真实肿瘤数据四类干预的反应，权重以Apache 2.0协议开放，一台工作站级GPU就能跑起来。虚拟筛选，指先在计算机里评估成千上万种化合物，再挑少数送进真实实验，也就是湿实验。谷歌与卡尔·朱恩团队用它筛出能提高甲状腺癌细胞GPNMB蛋白表达的药物，让靶向GPNMB的CAR-T细胞杀死了原本抵抗治疗的肿瘤，公司同时标注这只是科研验证，结论仍需拓展检验。</p>
+<p>英伟达12月2日在官方博客披露与Arc Institute共同开发的两款开源模型：CodonFM-5B适配mRNA设计与蛋白表达优化，CodonFM-5B-CDWT用密码子频率加权掩码识别隐性同义致病突变，参数量从此前的1B扩至50亿。博客把话说在前头：<strong>模型打分不等于可合成、免疫安全、体内有效</strong>，验证得靠实验自己做。连ADMET，也就是药物在体内的吸收、分布、代谢、排泄与毒性这组成药硬指标，现阶段也绕不开实验台。</p>
+<h2>药企追加订单，资本给不折叠蛋白的路线掏钱</h2>
+<p>12月2日，Genesis Molecular AI宣布扩大与吉利德（Gilead Sciences）的AI小分子发现合作，靶点从3个增至5个。靶点，指药物在体内要作用的目标蛋白或基因。扩容协议包含2500万美元首付款，5个靶点合计最高13亿美元里程碑付款，外加分级销售分成；吉利德负责临床开发与全球商业化，Genesis的GEMS平台负责同时优化效价、选择性与药代动力学。</p>
+<p>同一周，西雅图的Talus Bio完成1400万美元融资，由Two Bear Capital与Abstract Ventures领投。它的Ptarmigan-1平台不预测蛋白质三维结构，直接从氨基酸序列判断小分子能否结合，速度比主流共折叠算法快5000倍。人类约40%的蛋白没有稳定结构可供传统设计，这条路线把其中一部分重新拉进候选池。</p>
+<h2>AI设计的镇痛药进了人体，创始人自己先试</h2>
+<p>英矽智能12月2日公告，由生成式AI平台设计的非阿片类镇痛候选分子ISM9528完成首次人体给药。候选分子，指从大量化合物中挑出、准备推向临床验证的分子。临床I期检验新药在人体的安全性与药代特征，这项探索性研究在阿布扎比进行，公司创始人兼CEO扎沃洛科夫本人成为首位受试者，10月29日起按25毫克、45毫克、90毫克三个剂量递增，初步数据显示暴露量与剂量成正比，半衰期约9小时。</p>
+<p>更重的考题在后方：AI提名靶点并设计分子的Rentosertib，今年9月进入治疗特发性肺纤维化的III期临床。临床III期是在大规模患者中验证疗效、支撑上市申请的最后阶段，试验计划入组320人、给药52周。这条管线从靶点发现到敲定临床前候选分子，当时只用了约18个月。</p>
+<h2>监管把AI写进清单，审评只认证据不看出身</h2>
+<p>NMPA，即中国国家药品监督管理局。12月4日《健康报》刊文披露，《国家药监局关于「人工智能+药品监管」的实施意见》列出15个应用场景，覆盖研发、生产到审评监管，提出到2030年初步建成融合创新体系。文章划出一条边界：审评审批不会因为分子由AI设计就区别对待，安全性、有效性、质量可控的标准不变。FDA（美国食品药品监督管理局）与EMA（欧洲药品管理局）在2025年已联合发布AI药物开发质量管理规范指导原则。<strong>不问技术出身，只看证据</strong>，三大市场的规则正在向同一个方向收拢。</p>
+<h2>144亿美元进场，钱先去买实验台</h2>
+<p>过去六周，融资、授权与并购同时给出纪录级数字。据智药局在摩根士丹利闭门会后披露的统计，2026年前11个月全球AI制药融资约144亿美元，接近去年全年75亿美元的两倍；另据Dealroom统计，全年融资已达232亿美元。11月17日，Isomorphic Labs完成50亿美元C轮，20个月累计融资77亿美元，估值约500亿美元，部分资金投向自建生物工程设施。</p>
+<p>License-out，即把药物的海外开发与销售权益卖给跨国药企、换取首付款和里程碑付款，是中国公司的另一条主通道。据国家药监局数据，2026年上半年国内创新药对外授权81笔、总金额约1100亿美元；AI制药公司在其中占有一席，英矽智能上半年新增合作总值约73亿美元。</p>
+<p>模型公司在用真金白银买实验台，判断已经摆在数据里：<strong>算法供给越足，实验与临床产能越稀缺</strong>。12月有两个读数可盯：Absci的AI设计抗体ABS-201针对斑秃的I/IIa期13周中期数据预计本月读出；英矽智能Rentosertib的III期要在47家中心累计入组320例，<strong>入组快慢将直接检验AI管线的临床执行力</strong>。</p>
+<h2>信息来源</h2><ol>
+<li><a href="https://news.qq.com/rain/a/20261205A068LT00" rel="noopener noreferrer">财联社·科创板日报：英伟达、谷歌轮番祭出生物模型</a></li>
+<li><a href="https://news.qq.com/rain/a/20261205A06EEB00" rel="noopener noreferrer">生物世界：谷歌开源AI虚拟细胞模型CellGemma</a></li>
+<li><a href="https://synapse.zhihuiya.com/drug/3ebe3e8aaf9f4d2c8d01cbcabde20b74" rel="noopener noreferrer">智慧芽Synapse：吉利德与Genesis Molecular AI扩容合作</a></li>
+<li><a href="https://parsers.vc/news/261205-talus-bio-secures-14-million-to-advance" rel="noopener noreferrer">Parsers VC：Talus Bio完成1400万美元融资</a></li>
+<li><a href="https://top-pharma.eu/insilico-medicine-founder-volunteers-for-first-in-human-dosing-of-ai-designed-pain-drug-candidate" rel="noopener noreferrer">TopPharma：英矽智能ISM9528首次人体给药</a></li>
+<li><a href="https://www.jiemian.com/article/15412183.html" rel="noopener noreferrer">界面新闻：英矽智能的AI药，迎来52周大考</a></li>
+<li><a href="https://jkb.com.cn/technology/2026/1204/516009.html" rel="noopener noreferrer">健康报：AI应用给药品监管带来哪些影响</a></li>
+<li><a href="https://finance.sina.com.cn/roll/2026-12-05/doc-inkcaths4775025.shtml" rel="noopener noreferrer">新浪财经·智药局：AI制药融资翻倍狂飙</a></li>
+<li><a href="https://www.huxiu.com/article/4911096.html" rel="noopener noreferrer">虎嗅：AI制药融资创历史新高</a></li>
+</ol>
+</article><footer>本站为 AI 制药行业每日动态 的独立归档，原有邮件推送继续保留。域名 gsy730112.github.io/ai-pharma-daily</footer></main></body></html>
