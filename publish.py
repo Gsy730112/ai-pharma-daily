@@ -28,7 +28,7 @@ from pathlib import Path
 
 IMAP_HOST, IMAP_PORT = "imap.qq.com", 993
 SENDER = os.environ.get("MAIL_USER", "")
-DOMAIN = "gsy730112.github.io/ai-pharma-daily"
+DOMAIN = "daily.mygsy.com.cn"
 SITE_TITLE = "AI 制药行业每日动态"
 MAX_ARTICLES = 400
 LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^)]+)\)")
