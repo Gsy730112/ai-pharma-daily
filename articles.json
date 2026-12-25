@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-24 18:52",
+  "updated_at": "2026-12-25 11:18",
   "domain": "daily.mygsy.com.cn",
   "articles": [
+    {
+      "date": "2026-12-25",
+      "title": "模型精度抬高，药企开始付账",
+      "summary": "12月24日，分子之心披露MMFold在FoldBench全部172个抗体与抗原接触界面上首选预测成功率达82.0%，并",
+      "sources": 11,
+      "file": "articles/2026-12-25.html",
+      "time": "12-25 07:05"
+    },
     {
       "date": "2026-12-24",
       "title": "一管活细胞，闯过FDA的门",
