@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-25 11:18",
+  "updated_at": "2026-12-26 11:15",
   "domain": "daily.mygsy.com.cn",
   "articles": [
+    {
+      "date": "2026-12-26",
+      "title": "把模型装进药企的机房",
+      "summary": "12月25日，沐曦股份与扰动之心发布PerturbSeek生命科学智算平台及一体机，把虚拟细胞模型装进药企本地机房，相关",
+      "sources": 9,
+      "file": "articles/2026-12-26.html",
+      "time": "12-26 07:05"
+    },
     {
       "date": "2026-12-25",
       "title": "模型精度抬高，药企开始付账",

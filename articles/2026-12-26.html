@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="12月25日，沐曦股份与扰动之心发布PerturbSeek生命科学智算平台及一体机，把虚拟细胞模型装进药企本地机房，相关业务已形成百万级订单。同日，德睿智药在英文渠道公布InteraFold-2.1的FoldBench成绩达81.10%，一">
+<title>把模型装进药企的机房 · AI 制药行业每日动态</title><link rel="stylesheet" href="../assets/style.css"></head><body>
+<div class="top"><div class="inner"><div class="brand">AI 制药行业每日动态</div><h1><a href="../index.html" style="color:inherit">把模型装进药企的机房</a></h1><p>独立归档 · 全文阅读 · 按日期归档</p></div></div><main class="wrap">
+<nav class="readnav"><a href="../index.html">‹ 全部文章</a><span class="sp"></span><a href="2026-12-25.html">← 上一篇</a></nav><article class="reader">
+<div class="readmeta">AI 制药行业每日动态 · 2026-12-26 · 来源 9 条</div>
+<h1>把模型装进药企的机房</h1>
+<p class="lead">12月25日，沐曦股份与扰动之心发布PerturbSeek生命科学智算平台及一体机，把虚拟细胞模型装进药企本地机房，相关业务已形成百万级订单。同日，德睿智药在英文渠道公布InteraFold-2.1的FoldBench成绩达81.10%，一份核磁共振解析智能体报告称20道难题解对19道。算力与模型被压进实验日程，AI制药比拼的已不只是分数。</p>
+<h2>算力搬进机房，数据留在本地</h2>
+<p>药物研发数据一旦上传云端，就可能牵动知识产权归属。12月25日，沐曦股份与上海扰动之心联合发布PerturbSeek生命科学智算平台，并推出搭载曦云C系列GPU的双卡、四卡一体机，支持药企在自有环境里完成模型推理与微调，原始实验数据不必离开本地；双方合作历时约8个月。</p>
+<p>依托沐曦曦云C系列GPU与自研软件栈，扰动之心完成了单细胞染色质可及性基础模型AlphaATAC的原生训练。该模型参数规模5.88亿，训练覆盖20个数据集、634.7万个单细胞，面向全基因组序列、单碱基尺度，用于识别细胞类型、解析细胞亚群与基因调控机制。与只支持模型推理的适配不同，沐曦开放底层算子，支持在国产芯片上从头训练。针对虚拟细胞状态推演模型AlphaCell，双方在编码与解码环节联合优化，计算速度达到优化前的约3.1倍；这一数值来自特定模型的软硬件协同测试，不代表芯片通用性能整体提升。扰动之心首席科学家刘琦透露，一体机相关业务已形成百万级订单，已有药企客户在使用。</p>
+<h2>榜单继续抬升，分数仍属自报</h2>
+<p>抗体与抗原相接的地方叫结合界面，预测它能否贴合，决定实验室该先合成哪些抗体。12月25日，德睿智药通过美通社英文发布InteraFold-2.1的评测结果：在FoldBench-AB九种方法均有评分的164个界面上，首选预测成功率81.10%，即133个达标，比第二名Mol-1的71.95%高出9.15个百分点；在36组环肽与蛋白复合物上，27个达到预设精度，较HighFold4多8组。这份结果的中文版早在12月21日发出，与英文稿相隔4天。同日被行业汇总收录的北京大学、BioMap Research与深圳大学ProteinSage，则把结构先验写进预训练目标，推理时只需输入氨基酸序列。两项成绩均由研发方自报，未见独立团队复测；榜单领先与药物进入人体之间，仍隔着湿实验与临床。</p>
+<h2>解析与筛选提速，零候选仍是警告</h2>
+<p>分子结构错一个键连或一个立体中心，就可能让候选分子，即尚待验证成药性的化合物，白耗数年实验室工作。12月25日，至顶科技报道一套基于实验核磁共振（NMR）数据的智能体分子结构解析系统：在20道化合物结构难题中解对95%，接近单智能体基线的两倍。系统把规则化化学工具、三维机器学习与多个协作智能体串起来，由评审智能体反复挑错并修正键连与三维形状，最终给出带证据链的排序结果。</p>
+<p>同一份行业汇总里另有一条反向记录。药化猩球梳理BindCraft2与加速分支TurboCraft2的公开资料，RTX 5080显卡把PD-L1单域抗体设计耗时从12.2分钟压到4.3分钟，但两个版本通过计算筛选出的候选数均为0个。跑得更快不等于拿到值得进实验室的分子，虚拟筛选与ADMET（吸收、分布、代谢、排泄与毒性）评估仍要靠实验兜底。</p>
+<h2>数据成了硬通货，实验周期决定估值</h2>
+<p>12月25日，动脉网专访粒影生物创始人张影时提到，干实验预测与湿实验验证之间的数据接口，是AI蛋白设计的现实瓶颈。该公司用无细胞蛋白表达平台把单轮周期压到数小时至1天以内，单次成本降至原来的二十分之一，并搭建可追溯的数据治理体系。当天被收录的一份预印本则从另一侧提示风险：研究者仅凭生物模型权重，就能反推训练谱系与检查点顺序，54轮测试全部判对，还重建出99.6%被打乱的氨基酸身份，模型本身也是需要保护的数据资产。</p>
+<p>欧美日当天处于圣诞假期，未见AI新药获批、AI专属融资，也未见NMPA（中国国家药监局）、FDA（美国食品药品监督管理局）、EMA（欧洲药品管理局）发布相关新规。国家药监局12月25日发布的75个药品批准证明文件送达信息中，没有明确标注由AI设计的获批新药；近一周受关注的美国Latent-X3与安进siRNA合作均发生在更早日期，不计入当日。一体机卖到百万级订单，说明药企愿意为数据留在本地付钱。接下来可盯住一个具体指标：这批进入药企机房的模型，一年内能否产出通过实验验证、值得推进到IND（新药临床试验申请）申报的候选分子。</p>
+<h2>信息来源</h2><ol>
+<li><a href="https://sh.people.com.cn/n2/2026/1225/c134768-41790325.html" rel="noopener noreferrer">沐曦股份联合扰动之心发布PerturbSeek生命科学智算平台</a></li>
+<li><a href="https://m.thepaper.cn/newsDetail_forward_34787701" rel="noopener noreferrer">沐曦股份：国产算力正加快从「能用」到「好用」</a></li>
+<li><a href="https://m.cnfin.com/gs-lb/zixun/20261225/4513995_1.html" rel="noopener noreferrer">国芯配国模：沐曦股份与扰动之心达成合作</a></li>
+<li><a href="https://www.globenewswire.com/news-release/2026/12/25/3427406/0/en/mindrank-reports-81-1-success-rate-in-antibody-antigen-structure-prediction-test.html" rel="noopener noreferrer">MindRank Reports 81.1% Success Rate in Antibody–Antigen Structure Prediction Test</a></li>
+<li><a href="https://www.163.com/dy/article/LF1GMLDH05118UGF.html" rel="noopener noreferrer">面向实验核磁共振数据的智能体分子结构解析系统</a></li>
+<li><a href="https://drughot.com/daily" rel="noopener noreferrer">BindCraft2/TurboCraft2、ProteinSage 与粒影生物专访汇总</a></li>
+<li><a href="https://dy.163.com/article/LEVT176S05118K9D.html" rel="noopener noreferrer">专访粒影生物张影：AI蛋白高质量数据正成为模型公司争抢的稀缺资产</a></li>
+<li><a href="https://www.techbiotoday.com/" rel="noopener noreferrer">AI agents deduce training data and internal mechanics directly from biology model weights</a></li>
+<li><a href="https://www.cba-usa.news/topics/bispecific" rel="noopener noreferrer">国家药监局发布75个新批件与双抗、多抗动态汇总</a></li>
+</ol>
+</article><footer>本站为 AI 制药行业每日动态 的独立归档，原有邮件推送继续保留。域名 daily.mygsy.com.cn</footer></main></body></html>
