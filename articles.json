@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-27 10:43",
+  "updated_at": "2026-12-28 11:06",
   "domain": "daily.mygsy.com.cn",
   "articles": [
+    {
+      "date": "2026-12-28",
+      "title": "算法交卷，试管阅卷",
+      "summary": "12月27日，德睿智药把 InteraFold-2.1 的抗体界面复评与五类自研分子的实验数据一并披露，164个共享界面",
+      "sources": 9,
+      "file": "articles/2026-12-28.html",
+      "time": "12-28 07:05"
+    },
     {
       "date": "2026-12-27",
       "title": "AI开始替细胞算成本",
