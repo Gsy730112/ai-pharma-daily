@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-28 11:06",
+  "updated_at": "2026-12-29 12:48",
   "domain": "daily.mygsy.com.cn",
   "articles": [
+    {
+      "date": "2026-12-29",
+      "title": "模型坐到了对手席",
+      "summary": "12月28日，英矽智能股价创上市以来新低，3个交易日市值蒸发约33亿港元。此前公司宣布彻底停用Anthropic的Cla",
+      "sources": 9,
+      "file": "articles/2026-12-29.html",
+      "time": "12-29 07:05"
+    },
     {
       "date": "2026-12-28",
       "title": "算法交卷，试管阅卷",
