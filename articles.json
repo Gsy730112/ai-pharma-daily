@@ -1,7 +1,15 @@
 {
-  "updated_at": "2027-01-01 11:55",
+  "updated_at": "2027-01-02 11:37",
   "domain": "daily.mygsy.com.cn",
   "articles": [
+    {
+      "date": "2027-01-02",
+      "title": "元旦换挡，AI制药先算账",
+      "summary": "2027年1月1日，阿斯利康与Tempus AI总额2亿美元的五年肿瘤合作正式生效，同一天，中国创新药首发价格机制开始试",
+      "sources": 13,
+      "file": "articles/2027-01-02.html",
+      "time": "01-02 07:05"
+    },
     {
       "date": "2027-01-01",
       "title": "分子跑得快，临床走得慢",
